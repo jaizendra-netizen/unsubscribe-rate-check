@@ -1,0 +1,10 @@
+{
+  "name": "unsubscribe-rate-check",
+  "description": "Crystal command line tool and library: unsubscribe and spam complaint rate per campaign against limits you set.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
