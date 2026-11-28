@@ -1,0 +1,10 @@
+name: unsubscribe-rate-check
+version: 1.0.0
+description: Check unsubscribe and spam complaint rates per email campaign against limits you set, and flag the ones over or close to the limit.
+license: MIT
+crystal: ">= 1.10.0"
+authors:
+  - OneGTMLab <account@onegtmlab.dev>
+targets:
+  unsubscribe-rate-check:
+    main: src/cli.cr
